@@ -39,7 +39,6 @@ markers:
   - {type: 'tls:seg', offset: 112, content: '', id: KR3em005_jc_000-d14.p2s17}
   - {type: punctuation, offset: 114, content: 。, id: KR3em005_jc_000-bkkpn17}
   - {type: 'tls:seg', offset: 114, content: '', id: KR3em005_jc_000-d14.p2s18}
-  - {type: substitution, offset: 114, original: 予, replacement: 豫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4465}}
   - {type: punctuation, offset: 121, content: 。, id: KR3em005_jc_000-bkkpn18}
   - {type: 'tls:seg', offset: 121, content: '', id: KR3em005_jc_000-d14.p2s19}
   - {type: punctuation, offset: 129, content: 。, id: KR3em005_jc_000-bkkpn19}
@@ -70,7 +69,6 @@ markers:
   - {type: 'tls:seg', offset: 187, content: '', id: KR3em005_jc_000-d14.p2s32}
   - {type: punctuation, offset: 191, content: 。, id: KR3em005_jc_000-bkkpn32}
   - {type: 'tls:seg', offset: 191, content: '', id: KR3em005_jc_000-d14.p2s33}
-  - {type: substitution, offset: 192, original: 閱, replacement: 閲, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4561}}
   - {type: punctuation, offset: 194, content: 。, id: KR3em005_jc_000-bkkpn33}
   - {type: 'tls:seg', offset: 194, content: '', id: KR3em005_jc_000-d14.p2s34}
   - {type: punctuation, offset: 204, content: 。, id: KR3em005_jc_000-bkkpn34}
@@ -118,7 +116,6 @@ markers:
   - {type: 'tls:seg', offset: 309, content: '', id: KR3em005_jc_000-d15.p2s4}
   - {type: punctuation, offset: 315, content: 。, id: KR3em005_jc_000-bkkpn51}
   - {type: 'tls:seg', offset: 315, content: '', id: KR3em005_jc_000-d15.p2s5}
-  - {type: substitution, offset: 316, original: 秘, replacement: 祕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4452}}
   - {type: punctuation, offset: 319, content: 。, id: KR3em005_jc_000-bkkpn52}
   - {type: 'tls:seg', offset: 319, content: '', id: KR3em005_jc_000-d15.p2s6}
   - {type: punctuation, offset: 325, content: 。, id: KR3em005_jc_000-bkkpn53}
@@ -154,4 +151,4 @@ markers:
   - {type: 'tls:seg', offset: 391, content: '', id: KR3em005_jc_000-d15.p4s2}
   - {type: xml-element, offset: 396, content: '', id: KR3em005_jc_000-d15p4_end, name: p, role: close, attrs: {'xml:id': KR3em005_jc_000-d15p4}}
   back: []
-hash: sha256:3082e934e5b166bf1d335102889bf6a921420d1aaf0fa38ad85d6bdfe6a2b19c
+hash: sha256:391edaf922136c45cda24ca88a42c07de3b6f5fa2ba98829958628032705b85b
